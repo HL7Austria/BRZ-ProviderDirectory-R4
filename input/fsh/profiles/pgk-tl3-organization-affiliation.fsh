@@ -1,7 +1,7 @@
 //TBD
-Profile: PGKHubAffiliation
+Profile: PGKHubAffiliationEHVD
 Parent: OrganizationAffiliation
-Id: pgk-hub-affiliation
+Id: pgk-hub-affiliation-ehvd
 Title: "PGK Hub Affiliation"
 Description: "This profile defines the requirements for a FHIR OrganizationAffiliation representing the relationship between a PGK Hub operator and a healthcare organization. The PGK Hub operator is referenced through the organization element, while the healthcare organization is referenced through the participatingOrganization element."
 
