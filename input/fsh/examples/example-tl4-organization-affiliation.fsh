@@ -6,7 +6,7 @@ Usage: #example
 
 * active = true
 
-* meta.security[pgkTrustLevel].code = #tl-2
+* meta.security[pgkTrustLevel].code = #tl-4
 
 * organization = Reference(OrganizationAlpenConnectServicesGmbH)
 
@@ -22,7 +22,7 @@ Title: "Sanitätshaus AlpenVital - AlpenConnect PGK Hub Affiliation"
 Description: "This example illustrates the affiliation between the fictional medical equipment supplier Sanitätshaus AlpenVital GmbH and the PGK Hub operator AlpenConnect Services GmbH. The medical equipment supplier is registered by the hub operator and participates in PGK communication services through its Matrix homeserver."
 Usage: #example
 
-* meta.security[pgkTrustLevel].code = #tl-2
+* meta.security[pgkTrustLevel].code = #tl-4
 
 * active = true
 
