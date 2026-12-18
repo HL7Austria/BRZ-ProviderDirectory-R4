@@ -8,7 +8,7 @@ Title: "PGK Healthcare Service"
 Description: "TBD"
 
 * insert PGKTrustLevel(tl-2)
-* providedBy only Reference(PGKTL3Organization)
+* providedBy only Reference(PGKTL3Organization or PGKHubRegisteredOrganization)
 * providedBy 1..1
 //TBD: Matrix * category 1..1
 * type 0..0
